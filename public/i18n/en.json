@@ -48,8 +48,8 @@
   "headline": "Need a teamplayer? Here's what my colleagues say about me",
   "project": "Project",
   "linkedin": "LinkedIn Profile",
-  "feedback1": "I really enjoyed working with her on the Join project. She completed her tasks reliably and always kept track of the bigger picture. At the same time, she was helpful and open to other ideas and approaches. This made communication within the team work very well. Overall, she was a valuable contributor to our project, and I would gladly work with her again anytime.",
-  "feedback2": "Franzi and I worked together on Join, a Kanban-based project management app built with Angular 21 and Supabase. During our sprint, she took responsibility for all authentication — the AuthService, route guards, and login and sign-up flows — giving the rest of the team a solid foundation to build on from the start. She is reliable, raises blockers early, and communicates clearly when something is not yet working instead of letting it slide. I would gladly work with her again anytime.",
+  "feedback1": "I really enjoyed working with her on Join. She was reliable, helpful and open to other ideas. I would gladly work with her again anytime.",
+  "feedback2": "Franzi handled all authentication for Join. She is reliable, raises blockers early and communicates clearly. I would gladly work with her again anytime.",
   "feedback3": "She is a trustworthy team player and can cope with the stress of deadlines. Structured work and clear code."
 },
 "contact": {
