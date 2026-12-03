@@ -43,15 +43,13 @@
   }
 },
 "references": {
+  "mobileHeadline": "Du suchst eine Teamplayerin?",
+  "mobileDescription": "Das sagen meine Kolleginnen und Kollegen über mich.",
   "headline": "Du suchst eine Teamplayerin? Das sagen meine Kolleginnen und Kollegen über mich",
-
   "project": "Projekt",
   "linkedin": "LinkedIn Profil",
-
-  "feedback1": "Franziska hat Inhalte gemeinsam mit dem Team entwickelt, aufbereitet und termingerecht geliefert. Sie ist eine zuverlässige und freundliche Person.",
-
-  "feedback2": "Franziska ist eine zuverlässige und freundliche Person. Sie arbeitet strukturiert und schreibt sauberen Code. Ich empfehle sie gerne als Kollegin weiter.",
-
+  "feedback1": "Ich fand die Zusammenarbeit mit ihr im Join-Projekt sehr angenehm. Sie hat ihre Aufgaben zuverlässig erledigt und dabei immer den Überblick behalten. Gleichzeitig war sie hilfsbereit und offen für andere Ideen und Lösungsansätze. Der Austausch im Team hat dadurch sehr gut funktioniert. Insgesamt war sie eine wertvolle Unterstützung für unser Projekt und ich würde jederzeit wieder gerne mit ihr zusammenarbeiten.",
+  "feedback2": "Franzi und ich haben gemeinsam an Join gearbeitet, einer Kanban-basierten Projektmanagement-App mit Angular 21 und Supabase. Sie hat in unserem Sprint die gesamte Authentifizierung übernommen — den AuthService, die Route Guards sowie die Login- und Sign-up-Flows — wodurch der Rest des Teams von Anfang an auf einer soliden Grundlage aufbauen konnte. Sie ist zuverlässig, spricht Blocker frühzeitig an und kommuniziert klar, wenn etwas noch nicht funktioniert, statt es schleifen zu lassen. Ich würde jederzeit wieder mit ihr zusammenarbeiten.",
   "feedback3": "Sie ist eine vertrauenswürdige Teamplayerin und kann auch unter Zeitdruck zuverlässig arbeiten. Strukturierte Arbeitsweise und klarer Code."
 },
 "contact": {

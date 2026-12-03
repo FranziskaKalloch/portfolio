@@ -1,126 +1,104 @@
 @use '../../../scss/abstract/mixin';
-@use '../../../scss/base/global';
-@use '../../../scss/components/buttons';
 
 .app-references {
   padding-top: var(--section-gap);
   scroll-margin-top: 130px;
 }
 
-.ref__inner {
-  @include mixin.flex-center(column);
-}
-
 .ref__headline-div {
   margin-bottom: 70px;
   letter-spacing: 2px;
-}
-
-.ref__list {
-  @include mixin.flex-center;
-  gap: 16px;
-
-  &-item {
-    position: relative;
-  }
-}
-
-// NORMAL STATE
-
-.bubble-default {
-  opacity: 1;
-}
-
-.bubble-hover {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-//  HOVER STATE
-
-.ref__list-item:hover .bubble-default {
-  opacity: 0;
-}
-
-.ref__list-item:hover .bubble-hover {
-  opacity: 1;
+  text-align: center;
 }
 
 .ref__headline-div-mobile {
   display: none;
 }
 
-// CONTENT
+.ref__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding-inline: 24px;
+
+  &-item:last-child {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 600px;
+    justify-self: center;
+  }
+}
+
+.ref__list-item {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  padding: 72px 56px;
+}
+
+.ref__list-bubble {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bubble-default {
+  opacity: 1;
+}
+
+.bubble-hover {
+  opacity: 0;
+}
+
+.ref__list-item:hover {
+  .bubble-default {
+    opacity: 0;
+  }
+  .bubble-hover {
+    opacity: 1;
+  }
+}
 
 .ref__content {
-  @include mixin.flex-center(column);
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  gap: 22px;
+  min-width: 0;
+  width: 100%;
+  color: var(--secondary-color);
 
   &-header {
-    @include mixin.flex-center(column);
-    gap: 8px;
-    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
 
-    color: var(--secondary-color);
+    h2 {
+      margin-bottom: 8px;
+    }
   }
 
   &-feedback {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  &-link {
+    margin-top: 24px;
     text-align: center;
-    color: var(--secondary-color);
-    line-height: 1.1;
-    padding-bottom: 20px;
-    letter-spacing: 1px;
-    width: 230px;
-  }
 
-  &-link a {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    text-decoration-color: var(--primary-color);
-    letter-spacing: 1px;
-  }
-}
-
-// RESPONSIVE
-
-@include mixin.responsive(desktop) {
-  .ref__list {
-    gap: 12px;
-  }
-
-  .bubble-default,
-  .bubble-hover {
-    width: 360px;
-    height: auto;
-  }
-
-  .ref__content-feedback {
-    width: 210px;
-  }
-}
-@include mixin.responsive(tabletPro) {
-  .ref__list {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-    overflow-y: hidden;
-    justify-content: flex-start;
-    padding-bottom: 16px;
-    padding-inline: 42px;
-
-    gap: 64px;
+    a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
   }
 }
 
 @include mixin.responsive(tablet) {
-  .ref__inner {
-    align-items: flex-start;
+  .ref__list {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 680px;
+    margin-inline: auto;
   }
 
   .ref__headline-div {
@@ -128,107 +106,33 @@
   }
 
   .ref__headline-div-mobile {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    text-align: flex-start;
-    margin-bottom: 48px;
-    padding-inline: 48px;
-  }
-
-  .teamplayer {
-    letter-spacing: 2px;
-    font-size: 48px;
-  }
-
-  .color-white {
-    color: var(--secondary-color);
-    font-size: 20px;
-  }
-
-  .bubble-default,
-  .bubble-hover {
-    width: 500px;
-    height: auto;
-  }
-
-  .ref__list {
-    padding-inline: 100px;
-  }
-
-  .ref__content {
-    align-items: flex-start;
-  }
-
-  .ref__content-header {
-    align-items: flex-start;
-  }
-
-  .ref__content-feedback {
-    text-align: left;
-  }
-
-  .ref__content p,
-  .ref__content span {
-    font-size: 20px;
-  }
-
-  .ref__content h2 {
-    font-size: 32px;
-  }
-}
-@include mixin.responsive(mobile) {
-  .app-references {
-    padding-block: 48px;
-  }
-
-  .teamplayer {
-    font-size: 30px;
-  }
-
-  .color-white {
-    font-size: 18px;
-  }
-
-  .ref__list {
+    display: block;
     padding-inline: 32px;
-  }
+    margin-bottom: 48px;
 
-  .bubble-default,
-  .bubble-hover {
-    width: 380px;
-    height: 400px;
-  }
-
-  .ref__content {
-    align-items: center;
-
-    & p {
-      text-align: center;
+    h2 {
+      margin-bottom: 8px;
+    }
+    p {
+      color: var(--secondary-color);
     }
   }
-
-  .ref__content p,
-  .ref__content span {
-    font-size: 16px;
-  }
-
-  .ref__content h2 {
-    font-size: 28px;
-  }
 }
+
 @include mixin.responsive(mobileSmall) {
   .app-references {
     padding-block: 38px;
   }
-
+  .ref__list {
+    padding-inline: 12px;
+  }
+  .ref__list-item {
+    padding: 56px 32px;
+  }
   .teamplayer {
     font-size: 26px;
   }
-
-  .bubble-default,
-  .bubble-hover {
-    width: 340px;
-    height: 380px;
+  .ref__content-header h2 {
+    font-size: 28px;
   }
 }
